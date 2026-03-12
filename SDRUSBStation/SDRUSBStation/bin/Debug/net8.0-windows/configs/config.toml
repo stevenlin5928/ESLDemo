@@ -1,0 +1,15 @@
+[Cloud]
+  HostAddr = "202.39.254.129"
+  StoreCode = "yhiot"
+  User = "eWhpb3Q="
+  Password = "MTIzNDU2fHw4YzozYjo0YTozMTo3OTpjNg=="
+
+[Api]
+  Enabled = false
+  Port = 8080
+  CallUrl = "CALL_URL"
+  AuthUrl = "AUTH_URL"
+  AutoOpenBrowser = false
+
+[Debug]
+  Enabled = false
