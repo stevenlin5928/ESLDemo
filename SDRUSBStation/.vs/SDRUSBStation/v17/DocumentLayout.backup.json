@@ -1,17 +1,17 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\",
+  "WorkspaceRootPath": "D:\\Github\\ESLDemo\\SDRUSBStation\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|c:\\users\\steve\\onedrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\eink\\\u57FA\u7AD9\\esl\\sdrusbstation\\sdrusbstation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\sdrusbstation\\sdrusbstation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|c:\\users\\steve\\onedrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\eink\\\u57FA\u7AD9\\esl\\sdrusbstation\\sdrusbstation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\sdrusbstation\\sdrusbstation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|c:\\users\\steve\\onedrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\eink\\\u57FA\u7AD9\\esl\\sdrusbstation\\sdrusbstation\\esl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\sdrusbstation\\sdrusbstation\\esl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\esl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -28,11 +28,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "SDRUSBStation\\MainWindow.xaml.cs",
-              "ToolTip": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
               "RelativeToolTip": "SDRUSBStation\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAEoAAAAAAAAAAAAgwH4AAAAZAAAAAAAAAA==",
+              "ViewState": "AgIAAJsBAAAAAAAAAAAswLQBAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-22T10:34:02.295Z",
               "EditorCaption": ""
@@ -41,9 +41,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Esl.cs",
-              "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
               "RelativeDocumentMoniker": "SDRUSBStation\\Esl.cs",
-              "ToolTip": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
+              "ToolTip": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
               "RelativeToolTip": "SDRUSBStation\\Esl.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -53,13 +53,12 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
               "RelativeDocumentMoniker": "SDRUSBStation\\MainWindow.xaml",
-              "ToolTip": "C:\\Users\\steve\\OneDrive\\2022-\u5143\u6CD3\u79D1\u6280\\\u7522\u54C1\\EInk\\\u57FA\u7AD9\\ESL\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
+              "ToolTip": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
               "RelativeToolTip": "SDRUSBStation\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-17T11:51:01.649Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-17T11:51:01.649Z"
             }
           ]
         }
