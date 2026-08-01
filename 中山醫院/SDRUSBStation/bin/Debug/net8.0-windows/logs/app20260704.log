@@ -1,0 +1,19 @@
+﻿2026-07-04 14:40:19.946 +08:00 [INF] WPF Application started
+2026-07-04 14:40:20.423 +08:00 [INF] 找不到指定的背景程式。
+2026-07-04 14:40:20.919 +08:00 [INF] [{"id":24,"esltype_code":"ESL-58BWRY","esltemplate_name":"5.83  \u56db\u8272","esltemplate_default":0,"image":"\/upload\/templates\/6a110ca4651ee.png"},{"id":23,"esltype_code":"ESL-58BWRY","esltemplate_name":"5.8-yhiot-bak","esltemplate_default":1,"image":"\/upload\/templates\/6a0c10cddaa11.png"},{"id":19,"esltype_code":"ESL-37R","esltemplate_name":"NFC01","esltemplate_default":0,"image":"\/upload\/templates\/69d89615bfba5.png"},{"id":17,"esltype_code":"ESL-15MBWRY","esltemplate_name":"154-yhiot-#2","esltemplate_default":0,"image":"\/upload\/templates\/69b1317fc47a5.png"},{"id":16,"esltype_code":"ESL-26BWRY","esltemplate_name":"26-BWRY","esltemplate_default":0,"image":"\/upload\/templates\/69afeb3003e1c.png"},{"id":14,"esltype_code":"ESL-21R","esltemplate_name":"21-R","esltemplate_default":0,"image":"\/upload\/templates\/69afe3c2e772d.png"},{"id":8,"esltype_code":"ESL-15MBWRY","esltemplate_name":"154-yhiot-2","esltemplate_default":0,"image":"\/upload\/templates\/69afdc97bd392.png"},{"id":5,"esltype_code":"ESL-29BWRY","esltemplate_name":"2.9-sample","esltemplate_default":0,"image":"\/upload\/templates\/69af8513470dd.png"},{"id":3,"esltype_code":"ESL-58BWRY","esltemplate_name":"5.8-yhiot","esltemplate_default":0,"image":"\/upload\/templates\/6954e9b328965.png"},{"id":2,"esltype_code":"ESL-29BWRY","esltemplate_name":"2.9-yhiot","esltemplate_default":0,"image":"\/upload\/templates\/6954e703b9c7a.png"}]
+2026-07-04 14:40:58.304 +08:00 [INF] 回應狀態：OK
+2026-07-04 14:40:58.305 +08:00 [INF] 回應內容：{"count":1,"error_code":0}
+2026-07-04 14:41:32.493 +08:00 [INF] {"count":1,"error_code":0}
+2026-07-04 14:42:23.193 +08:00 [INF] 回應狀態：OK
+2026-07-04 14:42:23.193 +08:00 [INF] 回應內容：{"count":1,"error_code":0}
+2026-07-04 14:43:28.714 +08:00 [INF] 回應狀態：OK
+2026-07-04 14:43:28.715 +08:00 [INF] 回應內容：{"count":1,"error_code":0}
+2026-07-04 14:44:01.041 +08:00 [INF] 回應狀態：OK
+2026-07-04 14:44:01.042 +08:00 [INF] 回應內容：{"count":1,"error_code":0}
+2026-07-04 14:44:36.534 +08:00 [INF] WPF Application exited
+2026-07-04 14:46:42.573 +08:00 [INF] WPF Application started
+2026-07-04 14:46:42.909 +08:00 [INF] 找不到指定的背景程式。
+2026-07-04 14:46:43.565 +08:00 [INF] [{"id":24,"esltype_code":"ESL-58BWRY","esltemplate_name":"5.83  \u56db\u8272","esltemplate_default":0,"image":"\/upload\/templates\/6a110ca4651ee.png"},{"id":23,"esltype_code":"ESL-58BWRY","esltemplate_name":"5.8-yhiot-bak","esltemplate_default":1,"image":"\/upload\/templates\/6a0c10cddaa11.png"},{"id":19,"esltype_code":"ESL-37R","esltemplate_name":"NFC01","esltemplate_default":0,"image":"\/upload\/templates\/69d89615bfba5.png"},{"id":17,"esltype_code":"ESL-15MBWRY","esltemplate_name":"154-yhiot-#2","esltemplate_default":0,"image":"\/upload\/templates\/69b1317fc47a5.png"},{"id":16,"esltype_code":"ESL-26BWRY","esltemplate_name":"26-BWRY","esltemplate_default":0,"image":"\/upload\/templates\/69afeb3003e1c.png"},{"id":14,"esltype_code":"ESL-21R","esltemplate_name":"21-R","esltemplate_default":0,"image":"\/upload\/templates\/69afe3c2e772d.png"},{"id":8,"esltype_code":"ESL-15MBWRY","esltemplate_name":"154-yhiot-2","esltemplate_default":0,"image":"\/upload\/templates\/69afdc97bd392.png"},{"id":5,"esltype_code":"ESL-29BWRY","esltemplate_name":"2.9-sample","esltemplate_default":0,"image":"\/upload\/templates\/69af8513470dd.png"},{"id":3,"esltype_code":"ESL-58BWRY","esltemplate_name":"5.8-yhiot","esltemplate_default":0,"image":"\/upload\/templates\/6954e9b328965.png"},{"id":2,"esltype_code":"ESL-29BWRY","esltemplate_name":"2.9-yhiot","esltemplate_default":0,"image":"\/upload\/templates\/6954e703b9c7a.png"}]
+2026-07-04 14:47:05.295 +08:00 [INF] 回應狀態：OK
+2026-07-04 14:47:05.296 +08:00 [INF] 回應內容：{"count":1,"error_code":0}
+2026-07-04 14:47:23.492 +08:00 [INF] WPF Application exited

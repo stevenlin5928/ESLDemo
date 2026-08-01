@@ -1,0 +1,25 @@
+{
+	"type": "AP_SVC_CFG",
+	"adv_group": 32,
+	"sync_time_interval_sec": 60,
+	"sync_time_cfg": {
+		"enable": false,
+		"duration_ms": 24100
+	},
+	"adv_psm_interval_sec": 60,
+	"adv_listen_slave_enable": true,
+	"adv_psm_cfg": {
+		"enable": true,
+		"duration_ms": 2000,
+		"act_time_us": 3000,
+		"slp_cycle_ms": 1000,
+		"adv_interval_ms": 60000,
+		"adv_map": 7,
+		"wait_conn_ch_idx": 10
+	},
+	"rd_wr_svc_cfg": {
+		"retry_num": 3,
+		"parallel_num": 3,
+		"ap_chn_num": 255
+	}
+}

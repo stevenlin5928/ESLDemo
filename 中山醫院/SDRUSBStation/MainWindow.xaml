@@ -1,0 +1,90 @@
+﻿<Window x:Class="SDRUSBStation.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SDRUSBStation"
+        
+        mc:Ignorable="d"
+        Title="e-ink demotools(yhiot)" ShowInTaskbar="True" Height="560" Width="835" Closing="Window_Closing" WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize">
+    <Grid >
+        <!--<Grid.RowDefinitions>
+            <RowDefinition Height="368*"/>
+            <RowDefinition Height="385*"/>
+        </Grid.RowDefinitions>-->
+        <Menu Height="20" FontSize="14" FontWeight="Bold" FontFamily="Arial Black" VerticalAlignment="Top">
+            <MenuItem Header="Setup">
+                <MenuItem x:Name="MM_OpenIE" Header="開啟設定網頁" Click="MM_OpenIE_Click"></MenuItem>
+                <MenuItem x:Name="MM_Reload" Header="從新載入標籤與樣板" Click="MM_Reload_Click"></MenuItem>
+                <MenuItem x:Name="MM_TestCount" Visibility="Hidden" Header="Test count" Click="MM_TestCount_Click"></MenuItem>
+            </MenuItem>
+            <MenuItem x:Name="MM_ViewAllTag" Header="View"  Click="MM_View_Click">
+
+            </MenuItem>
+        </Menu>
+
+        <Button x:Name="Btn_BindTask" Content="Bind Task" HorizontalAlignment="Left" Margin="650,25,0,0" VerticalAlignment="Top" Height="44" Width="132" Click="Btn_BindTask_Click" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" Visibility="Hidden"/>
+
+        <Button x:Name="Btn_Start" Content="Start" HorizontalAlignment="Left" Margin="867,25,0,0" VerticalAlignment="Top" Height="44" Width="132" Click="Btn_Start_Click" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" Visibility="Hidden"/>
+        <Button x:Name="Btn_Update" Content="更新畫面" HorizontalAlignment="Left" Margin="408,455,0,0" VerticalAlignment="Top" Height="41" Width="132" Click="Btn_Update_Click" FontSize="16" FontFamily="Arial Black" FontWeight="Bold"/>
+        <Button x:Name="Btn_LED" Content="LED閃燈" HorizontalAlignment="Left" Margin="580,452,0,0" VerticalAlignment="Top" Height="41" Width="132" Click="Btn_LED_Click" FontSize="16" FontFamily="Arial Black" FontWeight="Bold"/>
+        <Label Content="品名(PN) : " HorizontalAlignment="Left" Margin="20,64,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="品號(PC) : " HorizontalAlignment="Left" Margin="20,104,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F1 : " HorizontalAlignment="Left" Margin="20,144,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F2 : " HorizontalAlignment="Left" Margin="20,184,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F3 : " HorizontalAlignment="Left" Margin="20,224,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F4 : " HorizontalAlignment="Left" Margin="20,264,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F5 : " HorizontalAlignment="Left" Margin="20,304,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F6 : " HorizontalAlignment="Left" Margin="20,344,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16" />
+        <Label Content="F7 : " HorizontalAlignment="Left" Margin="20,384,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F8 : " HorizontalAlignment="Left" Margin="20,424,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F10 : " HorizontalAlignment="Left" Margin="175,424,0,0" VerticalAlignment="Top" Width="52" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F9 : " HorizontalAlignment="Left" Margin="20,464,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="F11 : " HorizontalAlignment="Left" Margin="175,464,0,0" VerticalAlignment="Top" Width="52" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <Label Content="版面 : " HorizontalAlignment="Left" Margin="408,204,0,0" VerticalAlignment="Top" Width="88" FontFamily="Arial Black" FontWeight="Bold" FontSize="16"/>
+        <TextBox x:Name="Txt_PN" HorizontalAlignment="Left" Margin="123,64,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_PC" HorizontalAlignment="Left" Margin="123,104,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F1" HorizontalAlignment="Left" Margin="72,144,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F2" HorizontalAlignment="Left" Margin="72,184,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F3" HorizontalAlignment="Left" Margin="72,224,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F4" HorizontalAlignment="Left" Margin="72,264,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F5" HorizontalAlignment="Left" Margin="72,303,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F6" HorizontalAlignment="Left" Margin="72,343,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+
+        <TextBox x:Name="Txt_F7" HorizontalAlignment="Left" Margin="72,383,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="166" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+
+        <TextBox x:Name="Txt_F8" HorizontalAlignment="Left" Margin="72,423,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="100" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F9" HorizontalAlignment="Left" Margin="72,463,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="100" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F10" HorizontalAlignment="Left" Margin="232,423,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="100" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_F11" HorizontalAlignment="Left" Margin="234,463,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="100" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+        <TextBox x:Name="Txt_Barcode" HorizontalAlignment="Left" Margin="408,68,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="273" Height="40" FontSize="24" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+
+
+        <ComboBox x:Name="Combi_Temp" HorizontalAlignment="Left" Margin="511,204,0,0" VerticalAlignment="Top" Width="201" Height="28" FontSize="16" FontFamily="Arial Black" FontWeight="Bold"/>
+
+        <Slider x:Name="RedSlider"  ValueChanged="Slider_ValueChanged"  HorizontalAlignment="Left" Margin="417,303,0,0" VerticalAlignment="Top" Width="269" Maximum="30" AutoToolTipPlacement="TopLeft"/>
+        <Slider x:Name="GreenSlider"  ValueChanged="Slider_ValueChanged"  HorizontalAlignment="Left" Margin="417,333,0,0" VerticalAlignment="Top" Width="269" Maximum="30" AutoToolTipPlacement="TopLeft"/>
+        <Slider x:Name="BlueSlider"  ValueChanged="Slider_ValueChanged" HorizontalAlignment="Left" Margin="417,263,0,0" VerticalAlignment="Top" Width="269" Maximum="30" AutoToolTipPlacement="TopLeft"/>
+
+        <Rectangle x:Name="ColorRectangle"  HorizontalAlignment="Left" Height="30" Margin="408,390,0,0" Stroke="Black" VerticalAlignment="Top" Width="304"/>
+        <TextBlock Text="LED顯示顏色"  HorizontalAlignment="Left" Margin="516,425,0,0" VerticalAlignment="Top"  FontSize="16" Foreground="Black"/>
+
+        <Rectangle HorizontalAlignment="Left" Fill="Red"  Height="18" Margin="691,303,0,0" Stroke="Black" VerticalAlignment="Top" Width="21"/>
+        <Rectangle HorizontalAlignment="Left" Fill="Green"  Height="18" Margin="691,333,0,0" Stroke="Black" VerticalAlignment="Top" Width="21"/>
+        <Rectangle HorizontalAlignment="Left" Fill="Blue"  Height="18" Margin="691,263,0,0" Stroke="Black" VerticalAlignment="Top" Width="21"/>
+        <Label x:Name="Lbl_ESLCount" Content="ESL:" HorizontalAlignment="Left" Margin="502,28,0,0" VerticalAlignment="Top" Width="145" Height="28" FontSize="14" FontFamily="Arial Black" Visibility="Hidden"/>
+        <Label x:Name="Lbl_IP" Content="IP:" HorizontalAlignment="Left" Margin="22,30,0,0" VerticalAlignment="Top" Width="58" Height="28" FontSize="14" FontFamily="Arial Black"/>
+        <Label x:Name="Lbl_ESL" Content="ESL:" HorizontalAlignment="Left" Margin="891,79,0,0" VerticalAlignment="Top" Width="54" Height="28" FontSize="14" FontFamily="Arial Black" Visibility="Hidden"/>
+
+        <Label x:Name="Lbl_Barcode" Content="Tag Serial No:" HorizontalAlignment="Left" Margin="408,33,0,0" VerticalAlignment="Top" Width="205" Height="33" FontSize="16" FontFamily="Arial Black" />
+
+        <TextBox x:Name="Txt_storeId" HorizontalAlignment="Left" Margin="288,30,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="100" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center" IsEnabled="False"/>
+        <ComboBox x:Name="combo_ip" HorizontalAlignment="Left" Margin="80,30,0,0" VerticalAlignment="Top" Width="200" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+
+        <TextBox x:Name="Txt_ESLID" HorizontalAlignment="Left" Margin="945,79,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="195" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center" KeyDown="Txt_ESLID_KeyDown" RenderTransformOrigin="0.296,-1.553" Visibility="Hidden"/>
+        <CheckBox x:Name="checkbox_init" Content="init" HorizontalAlignment="Left" Margin="246,311,0,0" VerticalAlignment="Top" Width="86" FontSize="14" FontFamily="Arial Black" FontWeight="Bold"/>
+        <Label x:Name="Lbl_Message" Content="Label" HorizontalAlignment="Left" Margin="408,124,0,0" VerticalAlignment="Top" Width="407" FontSize="16" FontWeight="Bold" FontFamily="Arial Black"/>
+
+
+    </Grid>
+</Window>

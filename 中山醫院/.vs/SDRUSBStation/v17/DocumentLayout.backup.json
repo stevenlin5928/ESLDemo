@@ -1,0 +1,132 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\viewalltag.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\viewalltag.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\viewalltag.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\viewalltag.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\globalsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\globalsetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\\u4E2D\u5C71\u91AB\u9662\\sdrusbstation\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|solutionrelative:sdrusbstation\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ViewAllTag.xaml",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\ViewAllTag.xaml",
+              "RelativeDocumentMoniker": "SDRUSBStation\\ViewAllTag.xaml",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\ViewAllTag.xaml",
+              "RelativeToolTip": "SDRUSBStation\\ViewAllTag.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-02T10:55:27.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ViewAllTag.xaml.cs",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\ViewAllTag.xaml.cs",
+              "RelativeDocumentMoniker": "SDRUSBStation\\ViewAllTag.xaml.cs",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\ViewAllTag.xaml.cs",
+              "RelativeToolTip": "SDRUSBStation\\ViewAllTag.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T04:10:25.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GlobalSetup.cs",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\GlobalSetup.cs",
+              "RelativeDocumentMoniker": "SDRUSBStation\\GlobalSetup.cs",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\GlobalSetup.cs",
+              "RelativeToolTip": "SDRUSBStation\\GlobalSetup.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-02T04:01:38.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\App.xaml",
+              "RelativeDocumentMoniker": "SDRUSBStation\\App.xaml",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\App.xaml",
+              "RelativeToolTip": "SDRUSBStation\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-02T04:00:12.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\App.xaml.cs",
+              "RelativeDocumentMoniker": "SDRUSBStation\\App.xaml.cs",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\App.xaml.cs",
+              "RelativeToolTip": "SDRUSBStation\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T08:13:03.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SDRUSBStation\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\MainWindow.xaml.cs",
+              "RelativeToolTip": "SDRUSBStation\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAHMBAAAAAAAAAAAmwJoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-25T05:14:26.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "SDRUSBStation\\MainWindow.xaml",
+              "ToolTip": "D:\\Github\\ESLDemo\\\u4E2D\u5C71\u91AB\u9662\\SDRUSBStation\\MainWindow.xaml",
+              "RelativeToolTip": "SDRUSBStation\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-22T04:08:52.796Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
