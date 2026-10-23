@@ -167,7 +167,7 @@
             </ListView.View>
         </ListView>
         <CheckBox x:Name="checkbox_init" Content="init" HorizontalAlignment="Left" Margin="246,311,0,0" VerticalAlignment="Top" Width="86" FontSize="14" FontFamily="Arial Black" FontWeight="Bold"/>
-        <CheckBox x:Name="CheckBox_NewVersion" Content="is new version" HorizontalAlignment="Left" Margin="1148,83,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="20" IsChecked="True"/>
+        <CheckBox x:Name="CheckBox_NewVersion" Content="is new version" HorizontalAlignment="Left" Margin="1148,83,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="20" IsChecked="False"/>
 
     </Grid>
 </Window>

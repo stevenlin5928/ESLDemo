@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Github\\ESLDemo\\SDRUSBStation\\",
+  "WorkspaceRootPath": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\",
   "Documents": [
     {
       "AbsoluteMoniker": "D:0:0:{26E9FE57-DF78-4C90-AAD8-B1C76EE09C9B}|SDRUSBStation\\SDRUSBStation.csproj|d:\\github\\esldemo\\sdrusbstation\\sdrusbstation\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -28,11 +28,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "MainWindow.xaml.cs",
-              "DocumentMoniker": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
               "RelativeDocumentMoniker": "SDRUSBStation\\MainWindow.xaml.cs",
-              "ToolTip": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml.cs",
               "RelativeToolTip": "SDRUSBStation\\MainWindow.xaml.cs",
-              "ViewState": "AgIAANoAAAAAAAAAAAAiwLQBAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAEMCAAAAAAAAAADwv1gCAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-11-22T10:34:02.295Z",
               "EditorCaption": ""
@@ -41,9 +41,9 @@
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Esl.cs",
-              "DocumentMoniker": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
+              "DocumentMoniker": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
               "RelativeDocumentMoniker": "SDRUSBStation\\Esl.cs",
-              "ToolTip": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
+              "ToolTip": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\Esl.cs",
               "RelativeToolTip": "SDRUSBStation\\Esl.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -53,12 +53,13 @@
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MainWindow.xaml",
-              "DocumentMoniker": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
+              "DocumentMoniker": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
               "RelativeDocumentMoniker": "SDRUSBStation\\MainWindow.xaml",
-              "ToolTip": "D:\\Github\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
+              "ToolTip": "D:\\GitHub\\ESLDemo\\SDRUSBStation\\SDRUSBStation\\MainWindow.xaml",
               "RelativeToolTip": "SDRUSBStation\\MainWindow.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2025-08-17T11:51:01.649Z"
+              "WhenOpened": "2025-08-17T11:51:01.649Z",
+              "EditorCaption": ""
             }
           ]
         }

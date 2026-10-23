@@ -44,7 +44,7 @@ namespace SDRUSBStation
 
             this.WindowStyle = WindowStyle.ToolWindow;
 
-            combo_ip.Items.Add("202.39.254.129");
+            combo_ip.Items.Add("202.39.254.130");
             combo_ip.Items.Add("192.168.100.32");
             combo_ip.Items.Add("192.168.100.45");
             combo_ip.SelectedIndex = 0;
@@ -596,8 +596,8 @@ namespace SDRUSBStation
                 eslItem.action = item.GetProperty("action").GetInt32();
                 if(eslItem.action != 0)
                 {
-                    eslItem.error_code = item.GetProperty("error_code").GetInt32();
-                    if(eslItem.error_code != 0)
+                //    eslItem.error_code = item.GetProperty("error_code").GetInt32();
+                //    if(eslItem.error_code != 0)
                         eslItem.BgColor = "RED";
                 }
                 
@@ -628,6 +628,8 @@ namespace SDRUSBStation
 
         private void MM_Reload_Click(object sender, RoutedEventArgs e)
         {
+            isNewVersion = CheckBox_NewVersion.IsChecked == true ? true : false;
+
             IPAddress = combo_ip.Text;
             storeid = Txt_storeId.Text;
             CheckBox_ESLALL.IsChecked = false;
@@ -788,5 +790,6 @@ namespace SDRUSBStation
             // 新增排序條件
             view.SortDescriptions.Add(new SortDescription(sortBy, ListSortDirection.Ascending));
         }
+
     }
 }
