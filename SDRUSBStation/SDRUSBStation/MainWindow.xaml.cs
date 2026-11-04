@@ -44,14 +44,13 @@ namespace SDRUSBStation
 
             this.WindowStyle = WindowStyle.ToolWindow;
 
-            combo_ip.Items.Add("202.39.254.130");
-            combo_ip.Items.Add("192.168.100.32");
-            combo_ip.Items.Add("192.168.100.45");
-            combo_ip.SelectedIndex = 0;
+            Txt_IP.Text = "202.39.254.130";
+            //combo_ip.Items.Add("202.39.254.130");
+            //combo_ip.SelectedIndex = 0;
             //Txt_Ip.Text = "119.29.73.40";
             //Txt_Ip.Text = "192.168.100.32"; 
             Txt_storeId.Text = "yhiot";
-            IPAddress = combo_ip.Text;
+            IPAddress = Txt_IP.Text;
             storeid = Txt_storeId.Text;
 
             Txt_F1.Text = "";
@@ -630,7 +629,7 @@ namespace SDRUSBStation
         {
             isNewVersion = CheckBox_NewVersion.IsChecked == true ? true : false;
 
-            IPAddress = combo_ip.Text;
+            IPAddress = Txt_IP.Text;
             storeid = Txt_storeId.Text;
             CheckBox_ESLALL.IsChecked = false;
             Combi_Temp.Items.Clear();
@@ -652,7 +651,7 @@ namespace SDRUSBStation
                 }
 
                 esl_List.Add(Txt_ESLID.Text);
-                SendPostAsync(Txt_ESLID.Text, Txt_storeId.Text, combo_ip.Text);
+                SendPostAsync(Txt_ESLID.Text, Txt_storeId.Text, Txt_IP.Text);
 
                 Txt_ESLID.Text = "";
                 //ListBox_Log.Items.Clear();

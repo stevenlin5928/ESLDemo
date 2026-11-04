@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SDRUSBStation")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+06fef219900b7860e7d7ab356eb3d257d4e191fb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f63deda763127bb2f4310c046f69fd3610303d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("SDRUSBStation")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SDRUSBStation")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

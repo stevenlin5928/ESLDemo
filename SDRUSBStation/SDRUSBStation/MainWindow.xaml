@@ -83,7 +83,9 @@
         <Label x:Name="Lbl_ESL" Content="ESL:" HorizontalAlignment="Left" Margin="891,79,0,0" VerticalAlignment="Top" Width="54" Height="28" FontSize="14" FontFamily="Arial Black"/>
 
         <TextBox x:Name="Txt_storeId" HorizontalAlignment="Left" Margin="288,30,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="100" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
-        <ComboBox x:Name="combo_ip" HorizontalAlignment="Left" Margin="80,30,0,0" VerticalAlignment="Top" Width="200" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold"/>
+        <TextBox x:Name="Txt_IP" HorizontalAlignment="Left" Margin="64,30,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="218" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center"/>
+
+        <!--<ComboBox x:Name="combo_ip" HorizontalAlignment="Left" Margin="80,30,0,0" VerticalAlignment="Top" Width="200" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold"/>-->
 
         <TextBox x:Name="Txt_ESLID" HorizontalAlignment="Left" Margin="945,79,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="195" Height="28" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" VerticalContentAlignment="Center" KeyDown="Txt_ESLID_KeyDown" RenderTransformOrigin="0.296,-1.553"/>
         <ListView x:Name="Listview_EinkID" Margin="358,92,0,0" FontSize="14" FontFamily="Arial Black" FontWeight="Bold" HorizontalAlignment="Left" Width="504">
@@ -167,7 +169,7 @@
             </ListView.View>
         </ListView>
         <CheckBox x:Name="checkbox_init" Content="init" HorizontalAlignment="Left" Margin="246,311,0,0" VerticalAlignment="Top" Width="86" FontSize="14" FontFamily="Arial Black" FontWeight="Bold"/>
-        <CheckBox x:Name="CheckBox_NewVersion" Content="is new version" HorizontalAlignment="Left" Margin="1148,83,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="20" IsChecked="False"/>
+        <CheckBox x:Name="CheckBox_NewVersion" Content="is new version" HorizontalAlignment="Left" Margin="1148,83,0,0" VerticalAlignment="Top" FontFamily="Arial Black" FontSize="20" IsChecked="False" IsEnabled="False"/>
 
     </Grid>
 </Window>
